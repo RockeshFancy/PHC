@@ -1,0 +1,34 @@
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\PHC Project.dll.config
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\PHC Project.dll
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\PHC Project.pdb
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\Microsoft.Crm.Sdk.Proxy.dll
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\Microsoft.Xrm.Sdk.dll
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.Buffers.dll
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.Memory.dll
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.ServiceModel.Http.dll
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.ServiceModel.Primitives.dll
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.Text.Json.dll
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.ValueTuple.dll
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\Microsoft.Crm.Sdk.Proxy.xml
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\Microsoft.Xrm.Sdk.xml
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.Buffers.xml
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.Memory.xml
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.ServiceModel.Http.pdb
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.ServiceModel.Primitives.pdb
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.Text.Json.xml
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\bin\Debug\System.ValueTuple.xml
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\obj\Debug\PHC Project.csproj.AssemblyReference.cache
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\obj\Debug\PHC Project.csproj.CoreCompileInputs.cache
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\obj\Debug\PHC Proj.A3302123.Up2Date
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\obj\Debug\PHC Project.dll
+C:\Users\Jampala.Rakesh\Desktop\PCH Solutions\PHC Project\PHC Project\obj\Debug\PHC Project.pdb
